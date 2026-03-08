@@ -16,6 +16,7 @@ We can modify the app to get a fact in another language by adding a language que
 
 client: http://localhost:1992/api/fun-fact?language=en
 
+````bash
 app.get("/api/fun-fact", async (req, res) => {
     const { language } = req.query;
     let response;
@@ -31,3 +32,4 @@ app.get("/api/fun-fact", async (req, res) => {
     };
     res.json(text);
 });
+````
